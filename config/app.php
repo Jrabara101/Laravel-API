@@ -2,6 +2,10 @@
 
 return [
 
+
+    'api_key' => env('APP_API_KEY', 'my-secret-key'),
+
+    
     /*
     |--------------------------------------------------------------------------
     | Application Name
